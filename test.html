@@ -1,0 +1,48 @@
+<DOCTYPE! html>
+<html lang="ua">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Опитування</title>
+</head>
+<body>
+<header>
+<h1>Опитування</h1>
+</header>
+<main>
+<h2>Заповніть форму</h2>
+<form>
+<label for="name">Ваше ім'я</label>
+<input type="text" id="name" name="name" required>
+<label for="email">Електронна пошта</label>
+<input type="email" id="email" name="email" required> 
+<label for="age">Вік</label>
+<select id="age" name="age">
+<option value="16-">До 16</option>
+<option value="16-20">16-20</option>
+<option value="20-30">20-30</option>
+<option value="30-40">30-40</option>
+<option value="40+">Від 40</option>
+</select>
+<label>Стать</label>
+<input type="radio" id="male" name="gender" value="male">
+<label for="male">Чоловік</label>
+<input type="radio" id="female" name="gender" value="female">
+<label for="female">Жінка</label>
+<label for="comments">Коментарі</label>
+<textarea id="comments" name="comments" rows="4"></textarea>
+<label>
+<input type="checkbox" name="consent">Даю згоду на участь в майбутніх опитуваннях
+</label>
+<label for="date">Дата участі</label>
+<input type="date" id="date" name="date">
+<button type="submit">Відправити</button>
+</form>
+</main>
+<footer>
+<p>&copy; 2024 Компанія. Всі права захищені.</p>
+<p>Lorem ispum dolor sit amet, consectetur adipiscing elit. Curabitur nec sem et eros luctus dignissim.</p>
+</footer>
+</body>
+</html>
+
